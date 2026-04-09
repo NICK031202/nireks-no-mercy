@@ -76,7 +76,7 @@ export default function Home({ setView, setRoomCode, setUsername, setSessionToke
   return (
     <div className="glass-panel p-6 md:p-12 w-full max-w-md animate-slide-up flex flex-col items-center">
       <h1 className="text-4xl md:text-5xl font-display font-black text-transparent bg-clip-text bg-gradient-to-r from-unoRed via-unoYellow to-unoBlue mb-8 tracking-tight">
-        NO MERCY
+        Nirek's No Mercy
       </h1>
       
       {error && <div className="w-full bg-unoRed/20 text-red-300 p-3 rounded-lg mb-4 text-center border border-red-500/30">{error}</div>}
